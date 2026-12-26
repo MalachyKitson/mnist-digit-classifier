@@ -30,6 +30,7 @@ def evaluate():
 
     ConfusionMatrixDisplay.from_predictions(y_val, predictions, cmap="Blues")
     plt.title("CNN Validation Confusion Matrix")
+    #plt.savefig("results/cnn_confusion_matrix.png", dpi=200, bbox_inches="tight")
     plt.show()
 
 

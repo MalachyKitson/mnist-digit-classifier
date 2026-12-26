@@ -21,6 +21,7 @@ def evaluate():
     ConfusionMatrixDisplay.from_predictions(y_val, y_pred, cmap="Blues")
 
     plt.title("MLP Validation Confusion Matrix")
+    #plt.savefig("results/mlp_confusion_matrix.png", dpi=200, bbox_inches="tight")
     plt.show()
 
     incorrect = np.where(y_pred != y_val)[0]
@@ -31,6 +32,7 @@ def evaluate():
         ax.axis("off")
 
     plt.tight_layout()
+    #plt.savefig("results/mlp_misclassifications.png", dpi=200, bbox_inches="tight")
     plt.show()
 
 

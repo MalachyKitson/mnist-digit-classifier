@@ -26,6 +26,7 @@ def plot_learning_curves():
     plt.title("MLP Learning Curves")
     plt.legend()
     plt.grid(True)
+    #plt.savefig("results/mlp_learning_curves.png", dpi=200, bbox_inches="tight")
     plt.show()
 
 if __name__ == "__main__":
